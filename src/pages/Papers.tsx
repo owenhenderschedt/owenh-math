@@ -20,7 +20,7 @@ function Papers() {
 
         <section className="publication-list" aria-label="Publications">
           {publications.map((paper, index) => {
-            const destination = paper.journal ?? paper.arxiv
+            const destination = paper.journal ?? paper.arxiv ?? paper.pdf
             const plainTitle =
               paper.title ??
               `${paper.titlePrefix ?? ''}${paper.titleMath ?? ''}${paper.titleSuffix ?? ''}`
@@ -73,6 +73,15 @@ function Papers() {
                       <>
                         <span className="meta-dot" aria-hidden="true">·</span>
                         <span>{paper.venue}</span>
+                      </>
+                    )}
+
+                    {paper.pdf && (
+                      <>
+                        <span className="meta-dot" aria-hidden="true">·</span>
+                        <a href={paper.pdf} target="_blank" rel="noreferrer">
+                          Manuscript PDF
+                        </a>
                       </>
                     )}
 

@@ -9,9 +9,17 @@ export type Publication = {
   venue?: string
   arxiv?: string
   journal?: string
+  pdf?: string
 }
 
 export const publications: Publication[] = [
+  {
+    title: 'Every flow-admissible signed graph has a nowhere-zero 8-flow',
+    authors: ['Henry Echeverría', 'Owen Henderschedt'],
+    year: 2026,
+    status: 'In preparation',
+    pdf: `${import.meta.env.BASE_URL}signed-graphs-8-flow-2026-12-01.pdf`,
+  },
   {
     titlePrefix: 'Yes, ',
     titleMath: '(2K_2,K_4)',
