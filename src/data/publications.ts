@@ -18,7 +18,7 @@ export const publications: Publication[] = [
     authors: ['Henry Echeverría', 'Owen Henderschedt'],
     year: 2026,
     status: 'In preparation',
-    pdf: `${import.meta.env.BASE_URL}signed-graphs-8-flow-2026-12-01.pdf`,
+    pdf: `${import.meta.env.BASE_URL}signed-graphs-8-flow-2026-12-01-bf970ea5.pdf`,
   },
   {
     titlePrefix: 'Yes, ',
