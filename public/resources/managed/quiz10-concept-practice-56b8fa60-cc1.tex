@@ -1,0 +1,384 @@
+\documentclass[12pt]{article}
+
+\usepackage[letterpaper,left=0.42in,right=0.42in,top=0.38in,bottom=0.38in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem,xcolor,fancyhdr}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\setlength{\abovedisplayskip}{1.5pt}
+\setlength{\belowdisplayskip}{1.5pt}
+\setlength{\abovedisplayshortskip}{1pt}
+\setlength{\belowdisplayshortskip}{1pt}
+\setlength{\jot}{1pt}
+
+\linespread{0.95}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\scriptsize\thepage}
+
+\definecolor{sectiongray}{gray}{0.935}
+
+\newcommand{\sectionbar}[1]{%
+  \vspace{0.07em}%
+  \noindent\colorbox{sectiongray}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+      \textbf{\small\strut #1\strut}%
+    }%
+  }%
+  \par\vspace{0.05em}%
+}
+
+\newcommand{\answerbar}[1]{%
+  \vspace{0.07em}%
+  \noindent\colorbox{sectiongray}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+      \strut\textbf{\small #1}\strut
+    }%
+  }%
+  \par\vspace{0.05em}%
+}
+
+\newlist{questions}{enumerate}{1}
+\setlist[questions]{
+  label=\arabic*.,
+  leftmargin=1.55em,
+  labelsep=0.35em,
+  itemsep=0.02em,
+  topsep=0pt,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+\begin{document}
+
+% ================================================================
+% PAGE 1: PRACTICE
+% ================================================================
+
+\begin{center}
+{\large\bfseries Math 2650 -- Quiz 10 Concept Practice}\\[-0.15em]
+{\scriptsize Match each problem to the corresponding Quiz 10 skill.
+For line-integral problems, \textbf{set up but do not evaluate}
+unless stated otherwise. Answers are on the back.}
+\end{center}
+
+\vspace{-0.30em}
+\footnotesize
+
+% ================================================================
+% A
+% ================================================================
+
+\sectionbar{A. Vector Fields}
+
+\medskip
+
+\begin{questions}
+
+\item
+Find the divergence of
+\[
+\mathbf F
+=
+\left\langle
+x^2ye^z,\,
+\ln(1+yz),\,
+xz^2+y^2z
+\right\rangle.
+\]
+
+\item
+Find the curl of
+\[
+\mathbf F
+=
+\left\langle
+xy^2+z^3,\,
+x^2z+y,\,
+yz^2-2x
+\right\rangle.
+\]
+
+\item
+A thin wire follows
+\[
+\mathbf r(t)
+=
+\langle 2t,\,1-t,\,3+2t\rangle,
+\qquad
+0\le t\le3,
+\]
+and has density
+\[
+\delta(t)=1+t^2.
+\]
+Set up, but do not evaluate, its mass.
+
+\item
+Find the values of \(b\) and \(c\) for which
+\[
+\mathbf F
+=
+\langle
+2xy+cz,\,
+x^2+bz,\,
+4x+3y
+\rangle
+\]
+is a gradient field.
+
+\end{questions}
+
+% ================================================================
+% B
+% ================================================================
+
+\vspace{.5cm}
+
+\sectionbar{B. Line Integrals}
+
+\medskip
+
+\begin{questions}
+\setcounter{questionsi}{4}
+
+\item
+Let \(C\) be the helix
+\[
+\mathbf r(t)
+=
+\langle2\cos t,\,2\sin t,\,t\rangle,
+\qquad
+0\le t\le\frac{\pi}{3}.
+\]
+Set up, but do not evaluate,
+\[
+\int_C (x+yz)\,ds.
+\]
+
+\item
+Set up, but do not evaluate, the work done by
+\[
+\mathbf F
+=
+\langle y+z,\,xz,\,x-y\rangle
+\]
+along the straight line from
+\[
+(0,1,2)
+\qquad\text{to}\qquad
+(2,1,4).
+\]
+
+\item
+Evaluate
+\[
+\int_{\pi/6}^{\pi/3}
+\left[
+-t\sin^2t+t\cos^2t+\sin t\cos t
+\right]dt.
+\]
+
+\item
+Evaluate
+\[
+\int_{(1,0,1)}^{(2,1,3)}
+(2xy+z)\,dx
++
+(x^2+2y)\,dy
++
+x\,dz.
+\]
+
+\item
+The curve \(C\) is traced by
+\[
+\mathbf r(t)
+=
+\langle1+t,\,2t,\,3-t\rangle,
+\qquad
+0\le t\le2.
+\]
+Set up, but do not evaluate,
+\[
+\int_C (xy+z^2)\,ds.
+\]
+
+\item
+Let \(C\) be the upper semicircle
+\[
+(x-1)^2+y^2=4,
+\]
+traversed from \((3,0)\) to \((-1,0)\).
+Set up, but do not evaluate,
+\[
+\int_C (x^2+y)\,ds.
+\]
+
+\end{questions}
+
+% ================================================================
+% PAGE 2: ANSWER KEY
+% ================================================================
+
+\newpage
+
+\begin{center}
+{\large\bfseries Answer Key}\\[-0.15em]
+{\scriptsize Final derivatives / setups only}
+\end{center}
+
+\vspace{-0.25em}
+\footnotesize
+
+% ================================================================
+% A ANSWERS
+% ================================================================
+
+\answerbar{A. Vector Fields}
+
+\begin{questions}
+
+\item
+\[
+\boxed{
+\nabla\cdot\mathbf F
+=
+2xye^z
++
+\frac{z}{1+yz}
++
+2xz+y^2
+}
+\]
+
+\item
+\[
+\boxed{
+\nabla\times\mathbf F
+=
+\left\langle
+z^2-x^2,\,
+3z^2+2,\,
+2xz-2xy
+\right\rangle
+}
+\]
+
+\item
+Since
+\[
+\lVert\mathbf r'(t)\rVert=3,
+\]
+\[
+\boxed{
+M=\int_0^3 3(1+t^2)\,dt
+}
+\]
+
+\item
+\[
+\boxed{
+b=3,\qquad c=4
+}
+\]
+
+\end{questions}
+
+% ================================================================
+% B ANSWERS
+% ================================================================
+
+\answerbar{B. Line Integrals}
+
+\begin{questions}
+\setcounter{questionsi}{4}
+
+\item
+Since
+\[
+\lVert\mathbf r'(t)\rVert=\sqrt5,
+\]
+\[
+\boxed{
+\int_0^{\pi/3}
+\left(2\cos t+2t\sin t\right)\sqrt5\,dt
+}
+\]
+
+\item
+Using
+\[
+\mathbf r(t)
+=
+\langle2t,\,1,\,2+2t\rangle,
+\qquad
+0\le t\le1,
+\]
+the work integral becomes
+\[
+\boxed{
+\int_0^1(4+8t)\,dt
+}
+\]
+
+\item
+Since
+\[
+\frac{d}{dt}
+\left(t\sin t\cos t\right)
+=
+-t\sin^2t+t\cos^2t+\sin t\cos t,
+\]
+\[
+\boxed{
+\left[t\sin t\cos t\right]_{\pi/6}^{\pi/3}
+=
+\frac{\pi\sqrt3}{24}
+}
+\]
+
+\item
+The differential is exact with potential
+\[
+f(x,y,z)=x^2y+xz+y^2.
+\]
+Thus
+\[
+\boxed{
+f(2,1,3)-f(1,0,1)
+=
+11-1
+=
+10
+}
+\]
+
+\item
+
+\[
+\boxed{
+\int_0^2
+\left[
+(1+t)(2t)+(3-t)^2
+\right]\sqrt6\,dt
+}
+\]
+
+\item
+\[
+\boxed{
+\int_0^\pi
+\left[
+(1+2\cos t)^2+2\sin t
+\right]2\,dt
+}
+\]
+
+\end{questions}
+
+\end{document}

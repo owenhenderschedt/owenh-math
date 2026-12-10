@@ -859,6 +859,74 @@ export const resourceTree: ResourceFolder = {
                         },
                       ],
                     },
+                    {
+                      id: 'resource-98df8c3d-bea',
+                      type: 'file',
+                      title: 'Quiz 08 Concept Practice',
+                      description: '',
+                      category: 'Recitation Practice',
+                      assets: [
+                        {
+                          type: 'pdf',
+                          path: '/resources/managed/quiz08-concept-practice-98df8c3d-bea.pdf',
+                        },
+                        {
+                          type: 'tex',
+                          path: '/resources/managed/quiz08-concept-practice-98df8c3d-bea.tex',
+                        },
+                      ],
+                    },
+                    {
+                      id: 'resource-57c35ed7-010',
+                      type: 'file',
+                      title: 'Quiz 09 Concept Practice',
+                      description: '',
+                      category: 'Recitation Practice',
+                      assets: [
+                        {
+                          type: 'pdf',
+                          path: '/resources/managed/quiz09-concept-practice-57c35ed7-010.pdf',
+                        },
+                        {
+                          type: 'tex',
+                          path: '/resources/managed/quiz09-concept-practice-57c35ed7-010.tex',
+                        },
+                      ],
+                    },
+                    {
+                      id: 'resource-56b8fa60-cc1',
+                      type: 'file',
+                      title: 'Quiz 10 Concept Practice',
+                      description: '',
+                      category: 'Recitation Practice',
+                      assets: [
+                        {
+                          type: 'pdf',
+                          path: '/resources/managed/quiz10-concept-practice-56b8fa60-cc1.pdf',
+                        },
+                        {
+                          type: 'tex',
+                          path: '/resources/managed/quiz10-concept-practice-56b8fa60-cc1.tex',
+                        },
+                      ],
+                    },
+                    {
+                      id: 'resource-e9b1f32f-16b',
+                      type: 'file',
+                      title: 'Quiz 11 Concept Practice',
+                      description: '',
+                      category: 'Recitation Practice',
+                      assets: [
+                        {
+                          type: 'pdf',
+                          path: '/resources/managed/quiz11-concept-practice-e9b1f32f-16b.pdf',
+                        },
+                        {
+                          type: 'tex',
+                          path: '/resources/managed/quiz11-concept-practice-e9b1f32f-16b.tex',
+                        },
+                      ],
+                    },
                   ],
                 },
                 {

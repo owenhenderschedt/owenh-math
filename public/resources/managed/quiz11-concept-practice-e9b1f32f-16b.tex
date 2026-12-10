@@ -1,0 +1,182 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.55in,footskip=21pt]{geometry}
+\usepackage{amsmath,amssymb,enumitem,xcolor,tikz}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+
+\definecolor{sectiongray}{gray}{0.935}
+\newcommand{\sectionbar}[1]{%
+  \par\addvspace{8pt}%
+  \noindent\colorbox{sectiongray}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{\bfseries\strut #1}}%
+  \par\nobreak\vspace{4pt}%
+}
+\newcommand{\pageheading}[2]{%
+  {\centering\Large\bfseries #1\par}%
+  \vspace{3pt}%
+  {\centering\small #2\par}%
+  \vspace{4pt}%
+}
+\newlist{questions}{enumerate}{1}
+\setlist[questions]{label=\textbf{\arabic*.},leftmargin=2.1em,
+  itemsep=5pt,topsep=1pt,parsep=0pt,partopsep=0pt}
+\newcommand{\F}{\mathbf F}
+\newcommand{\T}{\mathbf T}
+\newcommand{\n}{\mathbf n}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\divF}{\nabla\cdot\F}
+
+\begin{document}
+
+% Problems (front)
+\begingroup
+\setlist[questions]{label=\textbf{\arabic*.},leftmargin=2.1em,
+  itemsep=8pt,topsep=1pt,parsep=0pt,partopsep=0pt}
+\setlength{\abovedisplayskip}{4pt}
+\setlength{\belowdisplayskip}{4pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{3pt}
+
+\pageheading{Math 2650 -- Quiz 11 Concept Practice}%
+  {Problem numbers match the practice quiz. Solutions are on the back.}
+
+\sectionbar{A. Green's Theorem and Surface Area \hfill 1--3}
+\begin{questions}
+\item \textbf{Find a coefficient from circulation.}
+A simple closed curve \(C\), traversed counterclockwise, encloses an area of \(3\).
+Find \(A\) if
+\[
+  \oint_C (Ay+\sin x)\dd x+(6x+e^y)\dd y=21.
+\]
+
+\item
+\begin{minipage}[t]{0.72\linewidth}
+\textbf{Circulation around a composite region.}
+A \(6\times4\) rectangle has a semicircular notch cut inward along one
+of its sides of length \(4\). The entire side is the notch's diameter.
+Let \(C\) be the counterclockwise boundary of the remaining region.
+Use Green's theorem to find
+\[
+  \oint_C (x^2+2y)\dd x+(7x-\sin y)\dd y.
+\]
+\end{minipage}\hfill
+\begin{minipage}[t]{0.24\linewidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[x=4.8mm,y=4.8mm,line cap=round,font=\small]
+  \draw[fill=black!12,line width=0.6pt]
+    (0,0)--(6,0) arc[start angle=-90,end angle=-270,radius=2]
+    --(0,4)--cycle;
+  \draw[<->,thin] (0,4.48)--node[above,inner sep=1pt]{\(6\)}(6,4.48);
+  \draw[<->,thin] (-0.48,0)--node[left,inner sep=2pt]{\(4\)}(-0.48,4);
+\end{tikzpicture}
+\end{minipage}
+
+\item \textbf{Area of a plane patch.}
+Use polar coordinates to find the surface area of the part of
+\(2x-y+2z=6\) inside the cylinder \(x^2+y^2=9\).
+\end{questions}
+
+\sectionbar{B. Circulation and Outward Flux \hfill 4--6}
+For Problems 4 and 5, let \(\F=\langle x^3+xy,\,2x^2+2y^3\rangle\) and
+let \(C\) be the counterclockwise boundary of the quarter disk
+\(x\ge0,\ y\ge0,\ x^2+y^2\le4\).
+\begin{questions}[start=4]
+\item \textbf{Counterclockwise circulation.}
+Find \(\displaystyle\oint_C\F\cdot\T\dd s\).
+
+\item \textbf{Outward flux.}
+Find \(\displaystyle\oint_C\F\cdot\n\dd s\), where \(\n\) points outward.
+
+\item \textbf{Green's theorem on a polar region.}
+Let \(\F=\langle-y\sqrt{x^2+y^2},\,x\sqrt{x^2+y^2}\rangle\).
+Find the counterclockwise circulation ($\T \dd s$) around
+\(1\le r\le2,\ \pi/6\le\theta\le\pi/2\).
+\end{questions}
+
+\sectionbar{C. Surface Area, Scalar Surface Integrals, and Flux \hfill 7--10}
+\begin{questions}[start=7]
+\item \textbf{Area of a curved surface.}
+Find the surface area of \(2z+x^2+y^2=10\) between \(z=1\) and \(z=3\).
+
+\item \textbf{Scalar surface integral.}
+Let \(S\) be the part of \(z=\sqrt{9-x^2-y^2}\) above the region
+\(x^2+y^2\le4,\ y\ge |x|\).
+Evaluate
+\[
+  \iint_S z(x^2+y^2)\dd S.
+\]
+
+\item \textbf{Flux through a paraboloid.}
+Find the \emph{downward} flux of \(\F=\langle2x,2y,1+z\rangle\) through
+the part of \(z=6-2x^2-2y^2\) above the \(xy\)-plane.
+
+\item \textbf{Flux over a half-annulus.}
+Find the \emph{upward} flux of
+\(\F=\left\langle y,x,\dfrac{2+y}{x^2+y^2}\right\rangle\)
+through the part of \(z=x^2+y^4\) above
+\(x\le0,\ 1\le x^2+y^2\le9\).
+\end{questions}
+
+\endgroup
+\newpage
+
+% Solutions (back)
+\setlist[questions]{label=\textbf{\arabic*.},leftmargin=2.1em,
+  itemsep=13pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\pageheading{Quiz 11 Answer Key}{Setups and answers}
+
+\sectionbar{A. Green's Theorem and Surface Area \hfill 1--3}
+\begin{questions}
+\item \(\displaystyle 3(6-A)=21\quad\Longrightarrow\quad\boxed{A=-1}\).
+
+\item \(\displaystyle (7-2)\bigl(6\cdot4-\tfrac12\pi(2)^2\bigr)
+  =\boxed{120-10\pi}\).
+
+\item \(\displaystyle z=3-x+\tfrac12y,\qquad
+  \dd S=\sqrt{1+(-1)^2+(\tfrac12)^2}\,r\dd r\dd\theta
+  =\tfrac32 r\dd r\dd\theta,\qquad
+  \int_0^{2\pi}\int_0^3\tfrac32 r\dd r\dd\theta
+  =\boxed{\tfrac{27\pi}{2}}\).
+\end{questions}
+
+\sectionbar{B. Circulation and Outward Flux \hfill 4--6}
+\begin{questions}[start=4]
+\item \(\displaystyle
+  \int_0^{\pi/2}\int_0^2 3r^2\cos\theta\dd r\dd\theta=\boxed{8}\).
+
+\item \(\displaystyle
+  \int_0^{\pi/2}\int_0^2
+  \bigl(3r^3\cos^2\theta+6r^3\sin^2\theta+r^2\sin\theta\bigr)
+  \dd r\dd\theta=\boxed{9\pi+\tfrac83}\).
+
+\item \(\displaystyle
+  \int_{\pi/6}^{\pi/2}\int_1^2 3r^2\dd r\dd\theta
+  =\boxed{\frac{7\pi}{3}}\).
+\end{questions}
+
+\sectionbar{C. Surface Area, Scalar Surface Integrals, and Flux \hfill 7--10}
+\begin{questions}[start=7]
+\item \(\displaystyle
+  2\pi\int_2^{2\sqrt2}r\sqrt{1+r^2}\dd r
+  =\boxed{\frac{2\pi}{3}(27-5\sqrt5)}\).
+
+\item \(\displaystyle
+  \dd S=\frac{3}{z}\dd A,\qquad
+  \int_{\pi/4}^{3\pi/4}\int_0^2 3r^3\dd r\dd\theta=\boxed{6\pi}\).
+
+\item \(\displaystyle
+  \n\dd S=\langle-4x,-4y,-1\rangle\dd A,\qquad
+  -2\pi\int_0^{\sqrt3}(7+6r^2)r\dd r=\boxed{-48\pi}\).
+
+\item \(\displaystyle \n\dd S=\langle-2x,-4y^3,1\rangle\dd A\).
+\[
+  \iint_R\left(-2xy-4xy^3+\frac{2+y}{x^2+y^2}\right)\dd A
+  =\int_{\pi/2}^{3\pi/2}\int_1^3\frac{2}{r}\dd r\dd\theta
+  =\boxed{2\pi\ln 3}.
+\]
+\end{questions}
+\end{document}

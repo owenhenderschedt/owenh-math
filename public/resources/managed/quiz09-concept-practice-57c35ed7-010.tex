@@ -1,0 +1,379 @@
+\documentclass[11pt]{article}
+
+\usepackage[letterpaper,left=0.42in,right=0.42in,top=0.38in,bottom=0.5in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem,xcolor,fancyhdr}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Very compact math spacing
+\setlength{\abovedisplayskip}{1.5pt}
+\setlength{\belowdisplayskip}{1.5pt}
+\setlength{\abovedisplayshortskip}{1pt}
+\setlength{\belowdisplayshortskip}{1pt}
+\setlength{\jot}{1pt}
+
+% Slightly tighter line spacing
+\linespread{0.94}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\scriptsize\thepage}
+
+\definecolor{sectiongray}{gray}{0.935}
+
+\newcommand{\sectionbar}[1]{%
+  \vspace{0.07em}%
+  \noindent\colorbox{sectiongray}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+      \textbf{\small\strut #1\strut}%
+    }%
+  }%
+  \par\vspace{0.05em}%
+}
+
+\newcommand{\answerbar}[1]{%
+  \vspace{0.07em}%
+  \noindent\colorbox{sectiongray}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+      \strut\textbf{\small #1}\strut
+    }%
+  }%
+  \par\vspace{0.05em}%
+}
+
+\newlist{questions}{enumerate}{1}
+\setlist[questions]{
+  label=\arabic*.,
+  leftmargin=1.55em,
+  labelsep=0.35em,
+  itemsep=0.02em,
+  topsep=0pt,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+\begin{document}
+
+% ================================================================
+% PAGE 1: PRACTICE
+% ================================================================
+
+\begin{center}
+{\large\bfseries Math 2650 -- Quiz 09 Setup Practice}\\[-0.15em]
+{\scriptsize Set up each requested integral or transformed region.
+\textbf{Do not evaluate.} Answers are on the back.}
+\end{center}
+
+\vspace{-0.30em}
+\footnotesize
+
+% ================================================================
+% A
+% ================================================================
+
+\sectionbar{A. Choosing Coordinates and Describing Regions}
+
+\begin{questions}
+
+\item
+Set up an integral for the mass of the solid between
+\[
+z=12-2(x^2+y^2),\qquad z=2,
+\]
+with density
+\[
+\delta(x,y,z)=\frac{1}{1+x^2+y^2}.
+\]
+
+\item
+A sphere of radius $5$ is centered at the origin. Set up a
+spherical-coordinate integral for the volume of the part of the sphere
+above the plane $z=1$.
+
+\item
+In the first quadrant, let $R$ be bounded by
+\[
+y=x,\qquad x=3y,\qquad xy=2.
+\]
+Under the change of variables
+\[
+u=x-y,\qquad v=xy,
+\]
+find the equations of the three boundary curves in the $uv$-plane.
+
+\item
+An infinite solid lies between $z=4e^{-2(x^2+y^2)}$ and $z=0$,
+with density
+\[
+\delta(x,y,z)=e^{-(x^2+y^2)}.
+\]
+Set up the mass $M$ and the first moment
+\[
+M_z=\iiint_D z\delta\,dV,
+\]
+then state $\bar z$ in terms of $M$ and $M_z$.
+
+\end{questions}
+
+% ================================================================
+% B
+% ================================================================
+
+\sectionbar{B. Spherical and Cylindrical Applications}
+
+\begin{questions}
+\setcounter{questionsi}{4}
+
+\item
+Set up an integral for the volume inside
+\[
+x^2+y^2+z^2\le16,\qquad x<0,
+\]
+that lies above the cone
+\[
+z=\frac{1}{\sqrt3}\sqrt{x^2+y^2}.
+\]
+
+\item
+Let $D$ lie between $z=x^2+y^2$ and $z=4$, with density
+\[
+\delta(x,y,z)=\frac{2}{\pi}(x^2+y^2).
+\]
+Set up the moment of inertia $I_z$ about the $z$-axis.
+
+\item
+Let $D$ be the upper half-ball
+\[
+x^2+y^2+z^2\le25,\qquad z\ge0,
+\]
+with density
+\[
+\delta(x,y,z)=1+\sqrt{x^2+y^2+z^2}.
+\]
+Set up $M$ and $M_z=\iiint_D z\delta\,dV$, then state $\bar z$.
+
+\item
+Rewrite, but do not evaluate, the following integral in spherical
+coordinates:
+\[
+\int_{-3}^{3}
+\int_{-\sqrt{9-x^2}}^{\sqrt{9-x^2}}
+\int_{\sqrt{x^2+y^2}/\sqrt3}^{\sqrt{12-x^2-y^2}}
+(x^2+y^2+z^2)\,dz\,dy\,dx.
+\]
+
+\end{questions}
+
+% ================================================================
+% C
+% ================================================================
+
+\sectionbar{C. Change of Variables}
+
+\begin{questions}
+\setcounter{questionsi}{8}
+
+\item
+Let $R$ lie between the ellipses
+\[
+\frac{(x-1)^2}{4}+\frac{(y+2)^2}{9}=1,
+\qquad
+\frac{(x-1)^2}{4}+\frac{(y+2)^2}{9}=4.
+\]
+Using
+\[
+u=\frac{x-1}{2},\qquad v=\frac{y+2}{3},
+\]
+followed by polar coordinates in the $uv$-plane, set up
+\[
+\iint_R
+\frac{x-y}{\sqrt{(x-1)^2/4+(y+2)^2/9}}\,dA.
+\]
+
+\item
+Let $R$ be the parallelogram bounded by
+\[
+x+y=2,\quad x+y=5,\quad x-y=-1,\quad x-y=2.
+\]
+Using $u=x+y$ and $v=x-y$, set up
+\[
+\iint_R (x+y)^2e^{x-y}\,dA.
+\]
+
+\end{questions}
+
+% ================================================================
+% PAGE 2: ANSWERS
+% ================================================================
+
+\newpage
+
+\begin{center}
+{\large\bfseries Answer Key}\\[-0.15em]
+{\scriptsize Setups only}
+\end{center}
+
+\vspace{-0.25em}
+\footnotesize
+
+% ================================================================
+% A ANSWERS
+% ================================================================
+
+\answerbar{A. Choosing Coordinates and Describing Regions}
+
+\begin{questions}
+
+\item
+\[
+\boxed{
+M=
+\int_0^{2\pi}
+\int_0^{\sqrt5}
+\int_2^{12-2r^2}
+\frac{r}{1+r^2}\,dz\,dr\,d\theta
+}
+\]
+
+\item
+\[
+\boxed{
+V=
+\int_0^{2\pi}
+\int_0^{\arccos(1/5)}
+\int_{\sec\phi}^{5}
+\rho^2\sin\phi\,d\rho\,d\phi\,d\theta
+}
+\]
+
+\item
+\[
+\boxed{
+u=0,\qquad v=2,\qquad v=\frac34u^2
+}
+\]
+
+\item
+\[
+\boxed{
+M=
+\int_0^{2\pi}\int_0^\infty
+\int_0^{4e^{-2r^2}}
+e^{-r^2}r\,dz\,dr\,d\theta
+}
+\]
+\[
+\boxed{
+M_z=
+\int_0^{2\pi}\int_0^\infty
+\int_0^{4e^{-2r^2}}
+ze^{-r^2}r\,dz\,dr\,d\theta,
+\qquad
+\bar z=\frac{M_z}{M}
+}
+\]
+
+\end{questions}
+
+% ================================================================
+% B ANSWERS
+% ================================================================
+
+\answerbar{B. Spherical and Cylindrical Applications}
+
+\begin{questions}
+\setcounter{questionsi}{4}
+
+\item
+\[
+\boxed{
+V=
+\int_{\pi/2}^{3\pi/2}
+\int_0^{\pi/3}
+\int_0^4
+\rho^2\sin\phi\,d\rho\,d\phi\,d\theta
+}
+\]
+
+\item
+\[
+\boxed{
+I_z=
+\int_0^{2\pi}
+\int_0^2
+\int_{r^2}^{4}
+r^2\left(\frac{2}{\pi}r^2\right)r
+\,dz\,dr\,d\theta
+}
+\]
+
+\item
+\[
+\boxed{
+M=
+\int_0^{2\pi}
+\int_0^{\pi/2}
+\int_0^5
+(1+\rho)\rho^2\sin\phi
+\,d\rho\,d\phi\,d\theta
+}
+\]
+\[
+\boxed{
+M_z=
+\int_0^{2\pi}
+\int_0^{\pi/2}
+\int_0^5
+(\rho\cos\phi)(1+\rho)\rho^2\sin\phi
+\,d\rho\,d\phi\,d\theta,
+\qquad
+\bar z=\frac{M_z}{M}
+}
+\]
+
+\item
+\[
+\boxed{
+\int_0^{2\pi}
+\int_0^{\pi/3}
+\int_0^{2\sqrt3}
+\rho^4\sin\phi\,d\rho\,d\phi\,d\theta
+}
+\]
+
+\end{questions}
+
+% ================================================================
+% C ANSWERS
+% ================================================================
+
+\answerbar{C. Change of Variables}
+
+\begin{questions}
+\setcounter{questionsi}{8}
+
+\item
+\[
+\boxed{
+\int_0^{2\pi}
+\int_1^2
+6\bigl(3+2r\cos\theta-3r\sin\theta\bigr)
+\,dr\,d\theta
+}
+\]
+
+\item
+\[
+\boxed{
+\int_2^5
+\int_{-1}^{2}
+\frac12u^2e^v\,dv\,du
+}
+\]
+
+\end{questions}
+
+\end{document}
