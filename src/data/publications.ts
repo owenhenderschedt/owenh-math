@@ -10,6 +10,7 @@ export type Publication = {
   arxiv?: string
   journal?: string
   pdf?: string
+  lean?: string
 }
 
 export const publications: Publication[] = [
@@ -17,8 +18,9 @@ export const publications: Publication[] = [
     title: 'Every flow-admissible signed graph has a nowhere-zero 8-flow',
     authors: ['Henry Echeverría', 'Owen Henderschedt'],
     year: 2026,
-    status: 'In preparation',
-    pdf: `${import.meta.env.BASE_URL}signed-graphs-8-flow-2026-12-01-bf970ea5.pdf`,
+    status: 'Preprint',
+    arxiv: 'https://arxiv.org/abs/2612.06685',
+    lean: 'https://zenodo.org/records/24881074',
   },
   {
     titlePrefix: 'Yes, ',

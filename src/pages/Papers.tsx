@@ -98,6 +98,15 @@ function Papers() {
                       </>
                     )}
 
+                    {paper.lean && (
+                      <>
+                        <span className="meta-dot" aria-hidden="true">·</span>
+                        <a href={paper.lean} target="_blank" rel="noreferrer">
+                          Lean verification
+                        </a>
+                      </>
+                    )}
+
                     {paper.journal && (
                       <>
                         <span className="meta-dot" aria-hidden="true">·</span>
